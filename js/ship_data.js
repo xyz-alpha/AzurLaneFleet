@@ -21775,6 +21775,31 @@ const ship_data = {
     reload: [77.0, 534.0, 0.0, 57.0, 0.0],
     date: '2026年10月01日'
   },
+  9701140: {
+    nationality: 97,
+    type: 1,
+    base_list: [1, 2, 1],
+    id: 9701144,
+    skin_id: 9701140,
+    english_name: 'Kersaint.META !TWnoData',
+    star: 5,
+    rarity: 4,
+    retro: 0,
+    uni_id: '9701140',
+    painting: '30067_kersaint_meta',
+    jp_name: 'ケルサン(META)',
+    en_name: 'Kersaint META',
+    cn_name: '凯尔圣·META',
+    tw_name: '凱爾聖·META',
+    equip_1: [1],
+    equip_2: [5],
+    equip_3: [6],
+    equip_4: [10, 14],
+    equip_5: [10, 14],
+    eq_p: [1.4, 1.4, 0.75],
+    reload: [77.0, 534.0, 0.0, 57.0, 0.0],
+    date: '2026年12月01日'
+  },
 
   9702010: {
     nationality: 97,
