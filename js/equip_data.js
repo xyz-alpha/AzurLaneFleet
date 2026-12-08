@@ -15405,5 +15405,20 @@ const equip_data = {
     en_name: "Power from the Depths",
     equip_limit: 151300,
     cd: []
+  },
+  151320: {
+    nationality: 7,
+    type: 10,
+    rarity: 4,
+    tech: 0,
+    id: 151320,
+    icon: '151320',
+    ship_type_forbidden: [],
+    jp_name: '魔導秘典',
+    cn_name: '魔导秘典',
+    tw_name: "Mage's Grimoire",
+    en_name: "Mage's Grimoire",
+    equip_limit: 151320,
+    cd: []
   }
 };

@@ -3567,6 +3567,71 @@ const sp_weapon_data = {
     en_name: "VF-50 Devil Cat",
     tw_name: "VF-50 Devil Cat"
   },
+  9915760: {
+    id: 9915760,
+    icon: '15760',
+    eq_reload: [],
+    rarity: 4,
+    tech: 0,
+    limit: 10324,
+    type: 4,
+    jp_name: '相談屋の目星',
+    cn_name: "防风护目镜·时尚款",
+    en_name: "Counselor's Shades",
+    tw_name: "Counselor's Shades"
+  },
+  9915780: {
+    id: 9915780,
+    icon: '15780',
+    eq_reload: [],
+    rarity: 4,
+    tech: 0,
+    limit: 30507,
+    type: 6,
+    jp_name: 'アラタマ狐面',
+    cn_name: "强者的假面",
+    en_name: "Aratama Fox Mask",
+    tw_name: "Aratama Fox Mask"
+  },
+  9915800: {
+    id: 9915800,
+    icon: '15800',
+    eq_reload: [],
+    rarity: 4,
+    tech: 0,
+    limit: 20301,
+    type: 4,
+    jp_name: '運転メガネ',
+    cn_name: "知性的淑女",
+    en_name: "Operator's Spectacles",
+    tw_name: "Operator's Spectacles"
+  },
+  9915820: {
+    id: 9915820,
+    icon: '15820',
+    eq_reload: [],
+    rarity: 4,
+    tech: 0,
+    limit: 30401,
+    type: 6,
+    jp_name: '紅茶を持って優雅たれ',
+    cn_name: "执红茶而雅",
+    en_name: "No Elegance Without Tea",
+    tw_name: "No Elegance Without Tea"
+  },
+  9915840: {
+    id: 9915840,
+    icon: '15840',
+    eq_reload: [],
+    rarity: 4,
+    tech: 0,
+    limit: 40807,
+    type: 8,
+    jp_name: 'プラグテイル・ウェポン',
+    cn_name: "远洋狩猎者",
+    en_name: "Open Ocean Hunter",
+    tw_name: "Open Ocean Hunter"
+  },
   9915860: {
     id: 9915860,
     icon: '15860',
@@ -3643,7 +3708,7 @@ const sp_weapon_data = {
     jp_name: 'リリエルのロッド',
     cn_name: "莉莉艾露的法杖",
     en_name: "Liliel's Rod",
-    tw_name: "Liliel's Rod"
+    tw_name: "莉莉艾露的法杖"
   },
   9915980: {
     id: 9915980,
@@ -3656,6 +3721,6 @@ const sp_weapon_data = {
     jp_name: 'ミリエラの弓',
     cn_name: "美莉艾拉的弓",
     en_name: "Miriella's Bow",
-    tw_name: "Miriella's Bow"
+    tw_name: "美莉艾拉的弓"
   }
 };
