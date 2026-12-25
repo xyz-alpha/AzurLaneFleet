@@ -13599,6 +13599,21 @@ const equip_data = {
       241, 233, 225, 218, 210, 203, 195, 187, 180, 172, 165, 165,
       165, 165]
   },
+  91420: {
+    nationality: 8,
+    type: 10,
+    rarity: 5,
+    tech: 0,
+    id: 91420,
+    icon: '91420',
+    ship_type_forbidden: [],
+    jp_name: '守護の心',
+    cn_name: '守护之心',
+    tw_name: "Guardian's Heart",
+    en_name: "Guardian's Heart",
+    equip_limit: 0,
+    cd: []
+  },
 
   95000: {
     nationality: 6,
@@ -15416,7 +15431,7 @@ const equip_data = {
     ship_type_forbidden: [],
     jp_name: '魔導秘典',
     cn_name: '魔导秘典',
-    tw_name: "Mage's Grimoire",
+    tw_name: "魔導秘典",
     en_name: "Mage's Grimoire",
     equip_limit: 151320,
     cd: []
